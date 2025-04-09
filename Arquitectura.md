@@ -1,22 +1,9 @@
-# Arquitectura del Sistema
+# Arquitectura del sistema
 
-La arquitectura del juego está basada en un modelo Cliente/Servidor donde:
+Puedes ver la explicación textual en el [README.md](../blob/main/README.md#arquitectura-general).
 
-- El **cliente** representa la interfaz del jugador.
-- El **servidor** gestiona las partidas y mantiene el estado del juego.
+Aquí puedes consultar un diagrama visual de la arquitectura cliente/servidor:
 
-## Componentes:
+![UML](https://github.com/ApoloXD1712/Battleship/wiki/assets/uml.png)
 
-- **Cliente**: Python. Consola interactiva para el usuario.
-- **Servidor**: C++. Administra conexiones, partidas, turnos y validaciones.
-- **Protocolo BS-PROTO**: Encargado de estructurar los mensajes y coordinar las acciones entre cliente y servidor.
 
-![Diagrama UML o Arquitectura](coloca aquí imagen si se desea)
-
-## Diagrama de flujo general
-
-1. Conexión del cliente
-2. Registro del jugador
-3. Colocación de barcos
-4. Juego por turnos
-5. Verificación de victoria/derrota
