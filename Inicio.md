@@ -1,14 +1,16 @@
-# Bienvenido a la Wiki de Battleship
+# Bienvenido a la Wiki del proyecto Battleship
 
-Este proyecto fue desarrollado como parte del curso de Telemática con el objetivo de aplicar conocimientos de programación en red y protocolos de comunicación.
+Este repositorio contiene la implementación del juego de Batalla Naval en una arquitectura cliente/servidor, como parte del curso de Telemática - ST0255.
 
-Aquí encontrarás documentación detallada sobre:
+🔽 Toda la documentación principal se encuentra disponible en el archivo [README.md](../blob/main/README.md).
 
-- La arquitectura general del sistema.
-- Cómo ejecutar el cliente y el servidor.
-- Detalles del protocolo de comunicación.
-- Diseño y representación de los tableros.
-- Logs de eventos y auditoría.
-- Posibles mejoras y decisiones de diseño.
+---
 
-> Repositorio del proyecto: [Enlace al repo](https://github.com/ApoloXD1712/Battleship)
+## Contenido adicional de la Wiki
+
+- [Protocolo de Comunicación](Protocolo-de-Comunicacion)
+- [Detalles Técnicos Avanzados](Detalles-Tecnicos)
+- [Preguntas Frecuentes (FAQ)](Preguntas-Frecuentes)
+- [Diagrama de Arquitectura (opcional)](Arquitectura)
+
+> Puedes consultar el repositorio aquí: [Battleship Repo](https://github.com/ApoloXD1712/Battleship)
